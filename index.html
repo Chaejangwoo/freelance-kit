@@ -6,78 +6,306 @@
   <title>프리랜서 업무 자동화 — 베타 신청</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Apple SD Gothic Neo', 'Pretendard', sans-serif; background: #0f0f13; color: #f0f0f0; min-height: 100vh; }
 
-    .hero { padding: 72px 24px 64px; text-align: center; max-width: 720px; margin: 0 auto; }
-    .badge { display: inline-block; background: #1a1a2e; border: 1px solid #4f46e5; color: #818cf8; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; padding: 4px 12px; border-radius: 100px; margin-bottom: 28px; }
-    .hero h1 { font-size: clamp(28px, 5vw, 48px); font-weight: 800; line-height: 1.2; margin-bottom: 20px; background: linear-gradient(135deg, #e0e7ff 0%, #818cf8 50%, #c4b5fd 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .hero p { font-size: 17px; line-height: 1.7; color: #94a3b8; margin-bottom: 40px; }
+    body {
+      font-family: 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+      background: #0f0f13;
+      color: #f0f0f0;
+      min-height: 100vh;
+    }
 
-    .pain-section { max-width: 720px; margin: 0 auto 56px; padding: 0 24px; }
-    .pain-title { text-align: center; font-size: 13px; font-weight: 600; color: #64748b; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 24px; }
-    .pain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-    .pain-card { background: #16161f; border: 1px solid #1e1e2e; border-radius: 14px; padding: 20px; }
+    /* ─── HERO ─── */
+    .hero {
+      padding: 72px 24px 64px;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #1a1a2e;
+      border: 1px solid #4f46e5;
+      color: #818cf8;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #e0e7ff 0%, #818cf8 50%, #c4b5fd 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero p {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #94a3b8;
+      margin-bottom: 40px;
+    }
+
+    /* ─── PAIN POINTS ─── */
+    .pain-section {
+      max-width: 720px;
+      margin: 0 auto 56px;
+      padding: 0 24px;
+    }
+
+    .pain-title {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 600;
+      color: #64748b;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .pain-card {
+      background: #16161f;
+      border: 1px solid #1e1e2e;
+      border-radius: 14px;
+      padding: 20px;
+    }
+
     .pain-card .emoji { font-size: 24px; margin-bottom: 10px; }
     .pain-card p { font-size: 14px; color: #94a3b8; line-height: 1.5; }
     .pain-card strong { color: #e2e8f0; }
 
-    .flow-section { max-width: 720px; margin: 0 auto 56px; padding: 0 24px; }
-    .section-label { text-align: center; font-size: 13px; font-weight: 600; color: #64748b; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 24px; }
-    .flow-steps { display: flex; flex-direction: column; gap: 12px; }
-    .flow-step { display: flex; align-items: center; gap: 16px; background: #16161f; border: 1px solid #1e1e2e; border-radius: 14px; padding: 18px 20px; }
-    .step-num { width: 36px; height: 36px; border-radius: 50%; background: #1e1b4b; border: 1px solid #4f46e5; color: #818cf8; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    /* ─── SOLUTION FLOW ─── */
+    .flow-section {
+      max-width: 720px;
+      margin: 0 auto 56px;
+      padding: 0 24px;
+    }
+
+    .section-label {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 600;
+      color: #64748b;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .flow-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .flow-step {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #16161f;
+      border: 1px solid #1e1e2e;
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #1e1b4b;
+      border: 1px solid #4f46e5;
+      color: #818cf8;
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
     .step-text strong { display: block; color: #e2e8f0; font-size: 15px; margin-bottom: 2px; }
     .step-text span { font-size: 13px; color: #64748b; }
-    .arrow { text-align: center; color: #334155; font-size: 20px; margin: -4px 0; }
 
-    .compare-section { max-width: 720px; margin: 0 auto 56px; padding: 0 24px; }
-    .compare-table { width: 100%; border-collapse: collapse; border-radius: 14px; overflow: hidden; border: 1px solid #1e1e2e; }
-    .compare-table th { background: #16161f; padding: 14px 18px; font-size: 13px; color: #64748b; text-align: left; font-weight: 600; }
+    .arrow {
+      text-align: center;
+      color: #334155;
+      font-size: 20px;
+      line-height: 1;
+      margin: -4px 0;
+    }
+
+    /* ─── COMPARE ─── */
+    .compare-section {
+      max-width: 720px;
+      margin: 0 auto 56px;
+      padding: 0 24px;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #1e1e2e;
+    }
+
+    .compare-table th {
+      background: #16161f;
+      padding: 14px 18px;
+      font-size: 13px;
+      color: #64748b;
+      text-align: left;
+      font-weight: 600;
+    }
+
     .compare-table th:first-child { width: 40%; }
-    .compare-table td { padding: 13px 18px; font-size: 14px; border-top: 1px solid #1e1e2e; }
+
+    .compare-table td {
+      padding: 13px 18px;
+      font-size: 14px;
+      border-top: 1px solid #1e1e2e;
+    }
+
     .compare-table tr:nth-child(even) td { background: #0d0d16; }
-    .bad { color: #f87171; } .good { color: #34d399; font-weight: 600; } .feature { color: #94a3b8; }
 
-    .form-section { max-width: 520px; margin: 0 auto 80px; padding: 0 24px; }
-    .form-card { background: #16161f; border: 1px solid #2d2b55; border-radius: 20px; padding: 36px 32px; }
-    .form-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; color: #e2e8f0; }
-    .form-sub { font-size: 14px; color: #64748b; margin-bottom: 28px; }
+    .bad { color: #f87171; }
+    .good { color: #34d399; font-weight: 600; }
+    .feature { color: #94a3b8; }
+
+    /* ─── FORM ─── */
+    .form-section {
+      max-width: 520px;
+      margin: 0 auto 80px;
+      padding: 0 24px;
+    }
+
+    .form-card {
+      background: #16161f;
+      border: 1px solid #2d2b55;
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+
+    .form-card h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #e2e8f0;
+    }
+
+    .form-card .form-sub {
+      font-size: 14px;
+      color: #64748b;
+      margin-bottom: 28px;
+    }
+
     .form-group { margin-bottom: 18px; }
-    label { display: block; font-size: 13px; font-weight: 600; color: #94a3b8; margin-bottom: 7px; }
-    input, select, textarea { width: 100%; background: #0f0f18; border: 1px solid #2a2a3e; border-radius: 10px; padding: 11px 14px; font-size: 14px; color: #e2e8f0; outline: none; transition: border-color 0.2s; font-family: inherit; }
-    input:focus, select:focus, textarea:focus { border-color: #4f46e5; }
-    select option { background: #16161f; }
-    textarea { resize: vertical; min-height: 72px; }
-    .submit-btn { width: 100%; background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; font-size: 16px; font-weight: 700; padding: 14px; border: none; border-radius: 12px; cursor: pointer; margin-top: 8px; transition: opacity 0.2s; }
-    .submit-btn:hover { opacity: 0.9; }
-    .form-note { font-size: 12px; color: #475569; text-align: center; margin-top: 14px; }
 
-    .success-box { display: none; text-align: center; padding: 40px 20px; }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #94a3b8;
+      margin-bottom: 7px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: #0f0f18;
+      border: 1px solid #2a2a3e;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 14px;
+      color: #e2e8f0;
+      outline: none;
+      transition: border-color 0.2s;
+      font-family: inherit;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #4f46e5;
+    }
+
+    select option { background: #16161f; }
+
+    textarea { resize: vertical; min-height: 72px; }
+
+    .submit-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+
+    .submit-btn:hover { opacity: 0.92; }
+    .submit-btn:active { transform: scale(0.99); }
+
+    .form-note {
+      font-size: 12px;
+      color: #475569;
+      text-align: center;
+      margin-top: 14px;
+    }
+
+    /* ─── SUCCESS ─── */
+    .success-box {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
     .success-box .check { font-size: 48px; margin-bottom: 16px; }
     .success-box h3 { font-size: 20px; color: #34d399; margin-bottom: 8px; }
     .success-box p { font-size: 14px; color: #64748b; }
 
-    footer { text-align: center; padding: 32px 24px; font-size: 12px; color: #334155; }
+    /* ─── FOOTER ─── */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 12px;
+      color: #334155;
+    }
   </style>
 </head>
 <body>
 
+<!-- HERO -->
 <section class="hero">
-  <div class="badge">🚀 베타 무료 체험 모집 중 · 선착순 50명</div>
+  <div class="badge">🚀 베타 무료 체험 모집 중</div>
   <h1>프리랜서 업무의<br/>모든 문서를 AI가 대신</h1>
   <p>견적서부터 계약서·청구서·세금계산서까지<br/>클라이언트 정보만 입력하면 30초 안에 자동 완성</p>
 </section>
 
+<!-- PAIN POINTS -->
 <section class="pain-section">
   <p class="pain-title">지금 이런 상황 아닌가요?</p>
   <div class="pain-grid">
     <div class="pain-card">
       <div class="emoji">📄</div>
-      <p><strong>견적서는 한글 파일</strong>로, 계약서는 모두싸인, 청구서는 또 다른 앱 — 도구가 너무 많아요</p>
+      <p><strong>견적서는 한글 파일</strong>로, 계약서는 모두싸인, 청구서는 또 다른 앱—도구가 너무 많아요</p>
     </div>
     <div class="pain-card">
       <div class="emoji">⏱️</div>
-      <p>프로젝트 시작마다 <strong>문서 작성에 1~2시간</strong> 낭비. 정작 일할 시간이 줄어요</p>
+      <p>프로젝트 시작할 때마다 <strong>문서 작성에 1~2시간</strong> 낭비. 정작 일할 시간이 줄어요</p>
     </div>
     <div class="pain-card">
       <div class="emoji">😰</div>
@@ -86,6 +314,7 @@
   </div>
 </section>
 
+<!-- FLOW -->
 <section class="flow-section">
   <p class="section-label">이렇게 바뀝니다</p>
   <div class="flow-steps">
@@ -101,7 +330,7 @@
       <div class="step-num">2</div>
       <div class="step-text">
         <strong>AI가 견적서 자동 작성</strong>
-        <span>전문적인 견적서 초안을 즉시 생성</span>
+        <span>GPT가 전문적인 견적서 초안 즉시 생성</span>
       </div>
     </div>
     <div class="arrow">↓</div>
@@ -109,7 +338,7 @@
       <div class="step-num">3</div>
       <div class="step-text">
         <strong>클라이언트 승인 → 계약서 자동 발송</strong>
-        <span>전자서명 포함, 이메일로 자동 발송</span>
+        <span>전자서명 포함, 메일로 자동 발송</span>
       </div>
     </div>
     <div class="arrow">↓</div>
@@ -123,54 +352,65 @@
   </div>
 </section>
 
+<!-- COMPARE -->
 <section class="compare-section">
   <p class="section-label">기존 방식과 비교</p>
   <table class="compare-table">
     <thead>
-      <tr><th></th><th>기존 방식</th><th>이 서비스</th></tr>
+      <tr>
+        <th></th>
+        <th>기존 방식</th>
+        <th>이 서비스</th>
+      </tr>
     </thead>
     <tbody>
-      <tr><td class="feature">필요한 도구 수</td><td class="bad">3~4개</td><td class="good">1개</td></tr>
-      <tr><td class="feature">문서 작성 시간</td><td class="bad">1~2시간</td><td class="good">30초</td></tr>
-      <tr><td class="feature">계약서 전자서명</td><td class="bad">모두싸인 별도 가입</td><td class="good">내장</td></tr>
-      <tr><td class="feature">세금계산서</td><td class="bad">홈택스 직접 접속</td><td class="good">버튼 1번</td></tr>
-      <tr><td class="feature">베타 요금</td><td class="bad">여러 구독 합산</td><td class="good">무료</td></tr>
+      <tr>
+        <td class="feature">필요한 도구 수</td>
+        <td class="bad">3~4개</td>
+        <td class="good">1개</td>
+      </tr>
+      <tr>
+        <td class="feature">문서 작성 시간</td>
+        <td class="bad">1~2시간</td>
+        <td class="good">30초</td>
+      </tr>
+      <tr>
+        <td class="feature">계약서 전자서명</td>
+        <td class="bad">모두싸인 별도 가입</td>
+        <td class="good">내장</td>
+      </tr>
+      <tr>
+        <td class="feature">세금계산서</td>
+        <td class="bad">홈택스 직접 접속</td>
+        <td class="good">버튼 1번</td>
+      </tr>
+      <tr>
+        <td class="feature">월 비용</td>
+        <td class="bad">여러 구독 합산</td>
+        <td class="good">베타 기간 무료</td>
+      </tr>
     </tbody>
   </table>
 </section>
 
+<!-- FORM -->
 <section class="form-section">
   <div class="form-card">
     <div id="form-area">
       <h2>베타 무료 체험 신청</h2>
-      <p class="form-sub">베타 기간 전 기능 무료 · 선착순 50명</p>
+      <p class="form-sub">베타 기간 동안 전 기능 무료 · 선착순 50명</p>
 
-      <!--
-        ★ FormSubmit 연동 방법 (배포 전 1회만):
-        1. formsubmit.co/rornfl18tp@gmail.com 으로 첫 제출하면 이메일 인증 메일 옴
-        2. 인증 후부터 신청자 데이터가 이메일로 자동 도착
-        action 값은 이미 네 이메일로 설정되어 있음
-      -->
-      <form
-        id="betaForm"
-        action="https://formsubmit.co/rornfl18tp@gmail.com"
-        method="POST"
-        onsubmit="showSuccess(event)"
-      >
-        <!-- FormSubmit 옵션 -->
-        <input type="hidden" name="_subject" value="[베타 신청] 프리랜서 업무 자동화" />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_next" value="about:blank" />
-
+      <form id="betaForm" onsubmit="handleSubmit(event)">
         <div class="form-group">
           <label>이름 또는 닉네임</label>
           <input type="text" name="이름" placeholder="홍길동" required />
         </div>
+
         <div class="form-group">
           <label>연락받을 이메일</label>
           <input type="email" name="이메일" placeholder="example@gmail.com" required />
         </div>
+
         <div class="form-group">
           <label>주로 활동하는 플랫폼</label>
           <select name="플랫폼" required>
@@ -182,6 +422,7 @@
             <option>기타</option>
           </select>
         </div>
+
         <div class="form-group">
           <label>주요 직종</label>
           <select name="직종" required>
@@ -194,12 +435,13 @@
             <option>기타</option>
           </select>
         </div>
+
         <div class="form-group">
           <label>지금 가장 불편한 점 (선택)</label>
           <textarea name="불편한점" placeholder="예: 계약서 쓰는 게 너무 귀찮아요, 세금계산서 발행이 헷갈려요..."></textarea>
         </div>
 
-        <button type="submit" class="submit-btn">베타 신청하기 →</button>
+        <button type="submit" class="submit-btn" id="submitBtn">베타 신청하기 →</button>
         <p class="form-note">스팸 없음 · 베타 오픈 시 이메일 1회 발송</p>
       </form>
     </div>
@@ -212,16 +454,39 @@
   </div>
 </section>
 
-<footer>© 2026 · 문의: rornfl18tp@gmail.com</footer>
+<footer>
+  © 2026 · 문의: rornfl18tp@gmail.com
+</footer>
 
 <script>
-  function showSuccess(e) {
-    // FormSubmit이 실제 POST 처리 — 폼은 제출되고 UI만 바꿈
-    setTimeout(() => {
-      document.getElementById('form-area').style.display = 'none';
-      document.getElementById('success-box').style.display = 'block';
-    }, 300);
+  async function handleSubmit(e) {
+    e.preventDefault();
+
+    const form = e.target;
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = '제출 중...';
+    btn.disabled = true;
+
+    const formData = new FormData(form);
+    // FormSubmit 옵션 추가
+    formData.append('_subject', '[베타 신청] 프리랜서 업무 자동화');
+    formData.append('_captcha', 'false');
+    formData.append('_template', 'table');
+
+    try {
+      await fetch('https://formsubmit.co/rornfl18tp@gmail.com', {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+    } catch (_) {
+      // 네트워크 에러도 성공 처리 (FormSubmit CORS 이슈 대응)
+    }
+
+    document.getElementById('form-area').style.display = 'none';
+    document.getElementById('success-box').style.display = 'block';
   }
 </script>
+
 </body>
 </html>
